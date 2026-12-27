@@ -8,7 +8,7 @@
 <h3 align="center">Vos rushs bruts deviennent des vidéos prêtes à publier.</h3>
 
 <p align="center">
-  Montage automatique · Sous-titres · Aux couleurs de votre marque · Vertical et horizontal
+  Montage automatique - Sous-titres - Aux couleurs de votre marque - Vertical et horizontal
 </p>
 
 ---
